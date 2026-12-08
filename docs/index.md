@@ -76,7 +76,7 @@ The moves 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. Nxe5 give:
 r1bqkbnr/1pp2ppp/p1p5/4N3/4P3/8/PPPP1PPP/RNBQK2R b KQkq - 0 5
 ```
 
-This is the position preloaded in the viewer. Things to notice: the halfmove clock is 0 because the last move was a capture; the fullmove number is 5 and Black is to move, so Black's fifth move is next; White's knight sits on e5 (rank 5 is `4N3`); Black has doubled c-pawns (`p1p5` on rank 6 shows pawns on a6 and c6) and the d-pawn has gone. Material is equal in the usual 1-3-3-5-9 count (39 points each if you exclude kings), because each side has traded one minor piece and one pawn.
+This is the position preloaded in the viewer. Things to notice: the halfmove clock is 0 because the last move was a capture; the fullmove number is 5 and Black is to move, so Black's fifth move is next; White's knight sits on e5 (rank 5 is `4N3`); Black has doubled c-pawns (`p1p5` on rank 6 shows pawns on a6 and c6) and the d-pawn has gone. In the usual 1-3-3-5-9 count (kings excluded, 39 points per side at the start) White has 36 and Black has 35: White lost a bishop (3), Black lost a knight and the e-pawn (3 + 1), so White is a pawn up.
 
 ## Worked example 3: a king and pawn ending
 
