@@ -1,0 +1,4 @@
+site_name: FEN Board Viewer
+site_description: A small FEN-to-board viewer with a line-by-line guide to the six FEN fields.
+nav:
+  - Home: index.md
